@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{F6E14913-AD08-4635-91A4-6C4B761A19B1}|Test.vcxproj|solutionrelative:src\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F6E14913-AD08-4635-91A4-6C4B761A19B1}|Test.vcxproj|D:\\SCHOOL PROGRAMMING\\C\u002B\u002B\\OPENGL\\TEST\\DEPENDENCIES\\GLEW\\INCLUDE\\GL\\GLEW.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{F6E14913-AD08-4635-91A4-6C4B761A19B1}|Test.vcxproj|D:\\SCHOOL PROGRAMMING\\C\u002B\u002B\\OpenGL\\Test\\DEPENDENCIES\\GLEW\\INCLUDE\\GL\\GLEW.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F6E14913-AD08-4635-91A4-6C4B761A19B1}|Test.vcxproj|solutionrelative:DEPENDENCIES\\GLEW\\INCLUDE\\GL\\GLEW.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -30,8 +30,7 @@
               "RelativeToolTip": "Dependencies\\GLEW\\include\\GL\\glew.h",
               "ViewState": "AgIAAHkGAAAAAAAAAAAIwJgGAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-10-27T17:31:57.121Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T17:31:57.121Z"
             },
             {
               "$type": "Document",
@@ -41,7 +40,7 @@
               "RelativeDocumentMoniker": "src\\Application.cpp",
               "ToolTip": "D:\\SCHOOL PROGRAMMING\\C\u002B\u002B\\OpenGL\\Test\\src\\Application.cpp",
               "RelativeToolTip": "src\\Application.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAH8AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-26T13:45:58.902Z",
               "EditorCaption": ""
